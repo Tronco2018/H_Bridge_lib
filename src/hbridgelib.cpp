@@ -6,6 +6,9 @@
 MOTOR::MOTOR(pin_1, pin_2){
     this->pin_1 = pin_1;
     this->pin_2 = pin_2;
+
+    pinMode(pin_1, OUTPUT);
+    pinMode(pin_1, OUTPUT);
 }
 void MOTOR::alt(){
     digitalWrite(pin_1, LOW);
